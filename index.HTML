@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para o meu amor ❤️</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #4a4a4a;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+        }
+        .icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        h1 {
+            color: #ff4d6d;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #ff4d6d;
+        }
+        .btn {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+            width: 100%;
+        }
+        .btn:hover {
+            background-color: #ff758f;
+            transform: translateY(-2px);
+        }
+        .hidden-message {
+            display: none;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px dashed #ffc2d1;
+            font-style: italic;
+            color: #6c757d;
+            animation: fadeIn 0.5s ease-in-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="icon">🥺</div>
+        <h1>Me desculpa?</h1>
+        <p>Eu sei que dei mancada ontem sumindo e <span class="highlight">demorando para responder</span>. Não foi por mal, mas sei que é chato ficar esperando e você tem toda razão de estar brava.</p>
+        <p>Prometo prestar mais atenção e te avisar se eu for sumir. Você é muito importante para mim e eu não gosto de te ver chateada, ainda mais por bobeira minha.</p>
+        
+        <button class="btn" onclick="aceitarDesculpas()">Clica aqui para me desculpar</button>
+
+        <div id="mensagem" class="hidden-message">
+            Obrigado por ser a melhor namorada do mundo! ❤️ Prometo compensar isso hoje. Te amo!
+        </div>
+    </div>
+
+    <script>
+        function aceitarDesculpas() {
+            const msg = document.getElementById('mensagem');
+            msg.style.display = 'block';
+            const btn = document.querySelector('.btn');
+            btn.innerText = 'Desculpado! 🥰';
+            btn.style.backgroundColor = '#2a9d8f';
+            btn.style.pointerEvents = 'none';
+        }
+    </script>
+
+</body>
+</html>
